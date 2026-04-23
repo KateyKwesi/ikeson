@@ -1,0 +1,14 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Ikeson25 mark</title>
+  <rect width="96" height="96" rx="24" fill="#080B10"/>
+  <path d="M18 61.5C30.8 70.9 58.3 72.6 77.5 59.2" stroke="#A3E635" stroke-width="6" stroke-linecap="round"/>
+  <path d="M17.5 39.5C30.2 27.7 59.3 23.7 79.5 34.3" stroke="#16A3FF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M25.5 33H36.4L31.6 63H20.7L25.5 33Z" fill="white"/>
+  <path d="M41.2 33H52.8L49.1 55.8H65.4L64.2 63H36.3L41.2 33Z" fill="white"/>
+  <path d="M66.6 38.9C66.6 34.8 70.1 32.2 75.3 32.2C78.9 32.2 82 33.2 84.3 35L81.1 40.4C79.5 39.2 77.6 38.5 75.7 38.5C74.3 38.5 73.6 39 73.6 39.8C73.6 42.4 84.3 41.2 84.3 48.9C84.3 53.4 80.4 56.2 74.6 56.2C70.3 56.2 66.5 54.8 64.4 52.7L67.9 47.5C69.7 49 72.1 50 74.6 50C76.2 50 77.1 49.5 77.1 48.7C77.1 46 66.6 47.3 66.6 38.9Z" fill="white"/>
+  <circle cx="75" cy="18" r="3" fill="#FACC15"/>
+  <path d="M75 10V14" stroke="#FACC15" stroke-width="2" stroke-linecap="round"/>
+  <path d="M75 22V26" stroke="#FACC15" stroke-width="2" stroke-linecap="round"/>
+  <path d="M67 18H71" stroke="#FACC15" stroke-width="2" stroke-linecap="round"/>
+  <path d="M79 18H83" stroke="#FACC15" stroke-width="2" stroke-linecap="round"/>
+</svg>
